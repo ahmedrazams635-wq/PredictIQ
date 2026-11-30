@@ -1,0 +1,107 @@
+{
+  "selected_model": "logistic_regression",
+  "selection_metric": "f1",
+  "best_params": {
+    "model__C": 10.0
+  },
+  "cv_f1_mean": 0.6016762618555356,
+  "metrics": {
+    "accuracy": 0.70375,
+    "precision": 0.5217391304347826,
+    "recall": 0.7142857142857143,
+    "f1": 0.6030150753768844,
+    "roc_auc": 0.7866701425095586,
+    "confusion_matrix": [
+      [
+        383,
+        165
+      ],
+      [
+        72,
+        180
+      ]
+    ]
+  },
+  "feature_importance": [
+    {
+      "feature": "numerical__tenure_months",
+      "importance": 0.8239011098839506
+    },
+    {
+      "feature": "categorical__contract_type_Month-to-month",
+      "importance": 0.5764876072531651
+    },
+    {
+      "feature": "categorical__contract_type_Two year",
+      "importance": 0.44907671770455854
+    },
+    {
+      "feature": "numerical__num_support_calls",
+      "importance": 0.40428696580736223
+    },
+    {
+      "feature": "numerical__monthly_charges",
+      "importance": 0.3879071524108706
+    },
+    {
+      "feature": "categorical__tech_support_Yes",
+      "importance": 0.35827671433311237
+    },
+    {
+      "feature": "categorical__internet_service_Fiber optic",
+      "importance": 0.3061124571575045
+    },
+    {
+      "feature": "categorical__payment_method_Electronic check",
+      "importance": 0.2922194374373228
+    },
+    {
+      "feature": "categorical__online_security_Yes",
+      "importance": 0.251459054317196
+    },
+    {
+      "feature": "categorical__internet_service_DSL",
+      "importance": 0.2508861220525134
+    },
+    {
+      "feature": "categorical__contract_type_One year",
+      "importance": 0.24594593803599218
+    },
+    {
+      "feature": "categorical__payment_method_Credit card (automatic)",
+      "importance": 0.24497813659503478
+    },
+    {
+      "feature": "categorical__tech_support_No",
+      "importance": 0.23974166584572532
+    },
+    {
+      "feature": "categorical__internet_service_No",
+      "importance": 0.17376138359237706
+    },
+    {
+      "feature": "categorical__payment_method_Mailed check",
+      "importance": 0.1674165777859821
+    }
+  ],
+  "features": [
+    "tenure_months",
+    "monthly_charges",
+    "total_charges",
+    "num_support_calls",
+    "avg_monthly_gb_usage",
+    "contract_type",
+    "internet_service",
+    "payment_method",
+    "paperless_billing",
+    "senior_citizen",
+    "partner",
+    "dependents",
+    "tech_support",
+    "online_security",
+    "streaming_tv"
+  ],
+  "random_seed": 42,
+  "train_size": 3200,
+  "test_size": 800
+}

@@ -1,0 +1,15 @@
+[project]
+name = "predictiq"
+version = "1.0.0"
+description = "Customer churn prediction: EDA, model comparison, and a FastAPI prediction service."
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "RUF"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

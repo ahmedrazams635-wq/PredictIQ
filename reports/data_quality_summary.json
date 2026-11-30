@@ -1,0 +1,15 @@
+{
+  "n_rows": 4000,
+  "n_columns": 17,
+  "missing_values_by_column": {
+    "payment_method": 40,
+    "tech_support": 60,
+    "total_charges": 80,
+    "avg_monthly_gb_usage": 120
+  },
+  "duplicate_rows": 0,
+  "churn_class_balance": {
+    "No": 0.6852,
+    "Yes": 0.3147
+  }
+}

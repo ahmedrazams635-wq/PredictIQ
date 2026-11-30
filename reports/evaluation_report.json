@@ -1,0 +1,185 @@
+{
+  "data_quality": {
+    "n_rows": 4000,
+    "n_columns": 17,
+    "missing_values_by_column": {
+      "payment_method": 40,
+      "tech_support": 60,
+      "total_charges": 80,
+      "avg_monthly_gb_usage": 120
+    },
+    "duplicate_rows": 0,
+    "churn_class_balance": {
+      "No": 0.6852,
+      "Yes": 0.3147
+    }
+  },
+  "model_comparison": {
+    "logistic_regression": {
+      "metrics": {
+        "accuracy": 0.70375,
+        "precision": 0.5217391304347826,
+        "recall": 0.7142857142857143,
+        "f1": 0.6030150753768844,
+        "roc_auc": 0.7866701425095586,
+        "confusion_matrix": [
+          [
+            383,
+            165
+          ],
+          [
+            72,
+            180
+          ]
+        ]
+      },
+      "best_params": {
+        "model__C": 10.0
+      },
+      "cv_f1_mean": 0.6016762618555356,
+      "train_time_seconds": 1.25
+    },
+    "random_forest": {
+      "metrics": {
+        "accuracy": 0.7,
+        "precision": 0.5178571428571429,
+        "recall": 0.6904761904761905,
+        "f1": 0.5918367346938775,
+        "roc_auc": 0.7563578959564361,
+        "confusion_matrix": [
+          [
+            386,
+            162
+          ],
+          [
+            78,
+            174
+          ]
+        ]
+      },
+      "best_params": {
+        "model__max_depth": 8,
+        "model__n_estimators": 150
+      },
+      "cv_f1_mean": 0.5828737731808897,
+      "train_time_seconds": 7.77
+    },
+    "gradient_boosting": {
+      "metrics": {
+        "accuracy": 0.75875,
+        "precision": 0.6577540106951871,
+        "recall": 0.4880952380952381,
+        "f1": 0.5603644646924829,
+        "roc_auc": 0.7697471324296141,
+        "confusion_matrix": [
+          [
+            484,
+            64
+          ],
+          [
+            129,
+            123
+          ]
+        ]
+      },
+      "best_params": {
+        "model__learning_rate": 0.05,
+        "model__n_estimators": 200
+      },
+      "cv_f1_mean": 0.5135096711956424,
+      "train_time_seconds": 7.17
+    },
+    "svm_rbf": {
+      "metrics": {
+        "accuracy": 0.69125,
+        "precision": 0.5073746312684366,
+        "recall": 0.6825396825396826,
+        "f1": 0.5820642978003384,
+        "roc_auc": 0.7638019928165914,
+        "confusion_matrix": [
+          [
+            381,
+            167
+          ],
+          [
+            80,
+            172
+          ]
+        ]
+      },
+      "best_params": {
+        "model__C": 1.0,
+        "model__gamma": "scale"
+      },
+      "cv_f1_mean": 0.5904446714334259,
+      "train_time_seconds": 5.96
+    }
+  },
+  "selected_model": "logistic_regression",
+  "feature_importance": [
+    {
+      "feature": "numerical__tenure_months",
+      "importance": 0.8239011098839506
+    },
+    {
+      "feature": "categorical__contract_type_Month-to-month",
+      "importance": 0.5764876072531651
+    },
+    {
+      "feature": "categorical__contract_type_Two year",
+      "importance": 0.44907671770455854
+    },
+    {
+      "feature": "numerical__num_support_calls",
+      "importance": 0.40428696580736223
+    },
+    {
+      "feature": "numerical__monthly_charges",
+      "importance": 0.3879071524108706
+    },
+    {
+      "feature": "categorical__tech_support_Yes",
+      "importance": 0.35827671433311237
+    },
+    {
+      "feature": "categorical__internet_service_Fiber optic",
+      "importance": 0.3061124571575045
+    },
+    {
+      "feature": "categorical__payment_method_Electronic check",
+      "importance": 0.2922194374373228
+    },
+    {
+      "feature": "categorical__online_security_Yes",
+      "importance": 0.251459054317196
+    },
+    {
+      "feature": "categorical__internet_service_DSL",
+      "importance": 0.2508861220525134
+    },
+    {
+      "feature": "categorical__contract_type_One year",
+      "importance": 0.24594593803599218
+    },
+    {
+      "feature": "categorical__payment_method_Credit card (automatic)",
+      "importance": 0.24497813659503478
+    },
+    {
+      "feature": "categorical__tech_support_No",
+      "importance": 0.23974166584572532
+    },
+    {
+      "feature": "categorical__internet_service_No",
+      "importance": 0.17376138359237706
+    },
+    {
+      "feature": "categorical__payment_method_Mailed check",
+      "importance": 0.1674165777859821
+    }
+  ],
+  "error_analysis": {
+    "n_false_positives": 165,
+    "n_false_negatives": 72
+  }
+}
